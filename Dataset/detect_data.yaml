@@ -1,0 +1,8 @@
+path: Dataset/detect
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Grade_A
+  1: Grade_B
+  2: Grade_C

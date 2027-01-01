@@ -1,0 +1,1 @@
+Dataset is not bundled. Add data you have permission to use. For detection, use detect/images/{train,val,test} and detect/labels/{train,val,test} with YOLO box labels. For classification, use classify/train/{Grade_A,Grade_B,Grade_C} and classify/val/{Grade_A,Grade_B,Grade_C}. Keep training and validation images separate; avoid near-duplicate leakage.
